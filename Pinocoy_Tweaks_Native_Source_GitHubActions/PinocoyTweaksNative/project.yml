@@ -1,0 +1,21 @@
+name: PinocoyTweaks
+options:
+  bundleIdPrefix: id.my.pinocoy
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PinocoyTweaks:
+    type: application
+    platform: iOS
+    sources:
+      - PinocoyTweaks
+    info:
+      path: PinocoyTweaks/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: id.my.pinocoy.tweaks
+        PRODUCT_NAME: PinocoyTweaks
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+        GENERATE_INFOPLIST_FILE: NO
